@@ -1,0 +1,246 @@
+{
+  "source": {
+    "site": "Behance",
+    "gallery": "https://www.behance.net/gallery/256707017/AIRTABLE-BRAND-PATTERN",
+    "studio": "Please Call Me Champ Studio (Airtable Omni launch)",
+    "note": "Reference GIFs; recreated in the AdVenture Vivid 2026 palette. Shape language and motion type reproduced, not Airtable's exact brand artwork."
+  },
+  "palette_pairs": {
+    "navy-cloud": [
+      "#283750",
+      "#B4C8E1"
+    ],
+    "canopy-lime": [
+      "#0F503C",
+      "#BACD2D"
+    ],
+    "plum-orchid": [
+      "#5E1756",
+      "#C8AFF0"
+    ],
+    "crimson-pink": [
+      "#9B0032",
+      "#F3BDAF"
+    ],
+    "gold-vargas": [
+      "#8B5F13",
+      "#EAC857"
+    ],
+    "ocean-zen": [
+      "#007891",
+      "#14C8EB"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "01",
+      "name": "hourglass-bars",
+      "pair": "navy-cloud",
+      "ground": "#283750",
+      "ink": "#B4C8E1",
+      "measurement": "measurements/01.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/7e3700256707017.6ac48f69c6386.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "02",
+      "name": "shimmer-bands",
+      "pair": "canopy-lime",
+      "ground": "#0F503C",
+      "ink": "#BACD2D",
+      "measurement": "measurements/02.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/66f93b256707017.6ac6961804872.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "03",
+      "name": "vertical-bands",
+      "pair": "plum-orchid",
+      "ground": "#5E1756",
+      "ink": "#C8AFF0",
+      "measurement": "measurements/03.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/3e6efb256707017.6ac6961804fee.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "04",
+      "name": "dense-shimmer",
+      "pair": "canopy-lime",
+      "ground": "#0F503C",
+      "ink": "#BACD2D",
+      "measurement": "measurements/04.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/dd794d256707017.6ac6961805431.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "05",
+      "name": "bands",
+      "pair": "navy-cloud",
+      "ground": "#283750",
+      "ink": "#B4C8E1",
+      "measurement": "measurements/05.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/dde43b256707017.6ac696180321a.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "06",
+      "name": "speckle",
+      "pair": "plum-orchid",
+      "ground": "#5E1756",
+      "ink": "#C8AFF0",
+      "measurement": "measurements/06.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/4cb81d256707017.6ac6961807d48.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "07",
+      "name": "speckle-light",
+      "pair": "cloud-navy",
+      "ground": "#B4C8E1",
+      "ink": "#283750",
+      "measurement": "measurements/07.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/e4fa2a256707017.6ac69618039ac.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "08",
+      "name": "twinkle-sparse",
+      "pair": "ocean-zen",
+      "ground": "#007891",
+      "ink": "#14C8EB",
+      "measurement": "measurements/08.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/b50187256707017.6ac696180615c.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "09",
+      "name": "twinkle",
+      "pair": "crimson-pink",
+      "ground": "#9B0032",
+      "ink": "#F3BDAF",
+      "measurement": "measurements/09.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/51e527256707017.6ac6961807712.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "10",
+      "name": "data-dashes",
+      "pair": "canopy-lime",
+      "ground": "#0F503C",
+      "ink": "#BACD2D",
+      "measurement": "measurements/10.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/ce5084256707017.6ac69618044f5.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "11",
+      "name": "data-dashes",
+      "pair": "crimson-pink",
+      "ground": "#9B0032",
+      "ink": "#F3BDAF",
+      "measurement": "measurements/11.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/0e326b256707017.6ac696180579e.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "12",
+      "name": "diagonal-sweep-light",
+      "pair": "vargas-gold",
+      "ground": "#EAC857",
+      "ink": "#8B5F13",
+      "measurement": "measurements/12.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/8394bc256707017.6ac696180686a.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "13",
+      "name": "diagonal-sweep",
+      "pair": "gold-vargas",
+      "ground": "#8B5F13",
+      "ink": "#EAC857",
+      "measurement": "measurements/13.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/768af0256707017.6ac6961805ae9.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "14",
+      "name": "horizontal-wave",
+      "pair": "plum-orchid",
+      "ground": "#5E1756",
+      "ink": "#C8AFF0",
+      "measurement": "measurements/14.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/91ab30256707017.6ac6961804109.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "15",
+      "name": "chevron-bars",
+      "pair": "canopy-lime",
+      "ground": "#0F503C",
+      "ink": "#BACD2D",
+      "measurement": "measurements/15.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/b1dede256707017.6ac6961802daf.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "16",
+      "name": "chevron-bars",
+      "pair": "navy-cloud",
+      "ground": "#283750",
+      "ink": "#B4C8E1",
+      "measurement": "measurements/16.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/431333256707017.6ac69618064a3.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "17",
+      "name": "chevron-bars-light",
+      "pair": "zen-ocean",
+      "ground": "#14C8EB",
+      "ink": "#007891",
+      "measurement": "measurements/17.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/1b77ea256707017.6ac6961803da1.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "18",
+      "name": "chevron-bars-light",
+      "pair": "pink-crimson",
+      "ground": "#F3BDAF",
+      "ink": "#9B0032",
+      "measurement": "measurements/18.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/65b3c8256707017.6ac6961807a2b.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "27",
+      "name": "hourglass-hires",
+      "pair": "cloud-navy",
+      "ground": "#B4C8E1",
+      "ink": "#283750",
+      "measurement": "measurements/27.npz",
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/603417256707017.6ac48eed85235.gif",
+      "method": "grid (trace_measure + trace_render)"
+    },
+    {
+      "id": "19",
+      "name": "radial-burst",
+      "pair": "crimson-pink",
+      "ground": "#9B0032",
+      "ink": "#F3BDAF",
+      "measurement": null,
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/635b0c256707017.6ac6961804b9f.gif",
+      "method": "blob_trace (direct from gif; needs the ref gif)"
+    },
+    {
+      "id": "20",
+      "name": "radial-burst",
+      "pair": "plum-orchid",
+      "ground": "#5E1756",
+      "ink": "#C8AFF0",
+      "measurement": null,
+      "ref_gif": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/740a74256707017.6ac696180738f.gif",
+      "method": "blob_trace (direct from gif; needs the ref gif)"
+    }
+  ]
+}
